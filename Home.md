@@ -9,4 +9,5 @@ The window, transition speeds, the objects shown in each slide and the drawable 
 The objects can also be manipulated during playback, which allows the slideshow to reflect real-time feedback.
 
 - [[About]]
+- [[Reference]]
 - [[Requirements]]
